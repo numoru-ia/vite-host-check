@@ -1,0 +1,12 @@
+{
+  "name": "web",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "dev:container": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "vite": "~8.3.0"
+  }
+}

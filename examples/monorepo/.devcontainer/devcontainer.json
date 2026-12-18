@@ -1,0 +1,6 @@
+{
+  "name": "example",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:22",
+  "forwardPorts": [5173],
+  "postStartCommand": "cd apps/web && npx vite --host"
+}

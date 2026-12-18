@@ -1,0 +1,9 @@
+Vite Host Check
+Copyright 2026 Numoru
+
+This product includes software developed by Numoru (https://numoru.com).
+The projects under examples/ are fictitious and contain no customer data, real credentials or
+package code (lockfiles and configs only).
+The affected ranges come from the public advisory GHSA-p4f5-76q4-ffq7 (CVE-2026-140097) in the
+GitHub Advisory Database. This project is not affiliated with, endorsed by or sponsored by the Vite
+project, VoidZero, GitHub or CISA.
